@@ -1,0 +1,32 @@
+# 源文件
+*.ts
+!*.d.ts
+
+# 配置文件
+tsconfig.json
+.gitignore
+.npmignore
+
+# 开发工具
+.vscode
+.idea
+*.log
+
+# 测试文件
+**/*.test.ts
+**/*.spec.ts
+test/
+tests/
+__tests__/
+
+# 排除所有 map 文件（source map 和 declaration map）
+*.map
+**/*.map
+
+# 文档（保留 README.md）
+docs/
+
+# 其他
+.DS_Store
+node_modules
+
